@@ -1,17 +1,21 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 29/11/2026, 14:47:30.
+Gerado por `npm run atualizar-dados` em 30/11/2026, 19:30:09.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.07 m** em 2026-11-29 14:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=27/07/2026&dataFim=29/11/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.97 m** em 2026-11-29 14:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=27/07/2026&dataFim=29/11/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.07 m** em 2026-11-30 19:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=28/07/2026&dataFim=30/11/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.91 m** em 2026-11-30 18:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=28/07/2026&dataFim=30/11/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 27/11/2026 06:43 — [Defesa Civil alerta: inundação do rio Uruguai. Risco MUITO ALTO de inundação em São Borja](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-de-inundacao-em-sao-borja-6b0950a7bca77)
+- 30/11/2026 17:17 — [Defesa Civil alerta: Alerta LARANJA: tempestades com granizo e vento atuam nas proximidades de Vacaria](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-alerta-laranja-tempestades-com-granizo-e-vento-atuam-nas-proximidades-de-vacaria)
+- 30/11/2026 15:29 — [Defesa Civil alerta: condição de ALERTA para chuvas intensas que atuam nas proximidades de Muitos Capões](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuvas-intensas-que-atuam-nas-proximidades-de-muitos-capoes)
+- 30/11/2026 14:50 — [Defesa Civil alerta: condição de ALERTA para tempestades com granizo e vento que atuam nas proximidades de Passo Fundo](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-granizo-e-vento-que-atuam-nas-proximidades-de-passo-fu-6b0db75827ece)
 - 23/11/2026 00:00 — [Defesa Civil mobiliza voluntários e reforça assistência a famílias atingidas em Tupanciretã](https://www.defesacivil.rs.gov.br/defesa-civil-mobiliza-voluntarios-e-reforca-assistencia-a-familias-atingidas-em-tupancireta)
-- 26/11/2026 06:57 — [Defesa Civil alerta: inundação do rio Uruguai. Risco MUITO ALTO de inundação em São Borja](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-de-inundacao-em-irai-6b0839986c21e-6b0839cff0824)
+- 30/11/2026 09:16 — [Defesa Civil alerta: condição de ALERTA para tempestades com granizo e vento que atuam nas proximidades de Getúlio Vargas](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-granizo-e-vento-que-atuam-nas-proximidades-de-getulio-vargas)
+- 30/11/2026 07:45 — [Defesa Civil alerta: condição de ALERTA para chuvas intensas que atuam nas proximidades de Cachoeira do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuvas-intensas-que-atuam-nas-proximidades-de-cachoeira-do-sul)
+- 30/11/2026 07:45 — [Defesa Civil alerta: condição de ALERTA para chuvas intensas que atuam nas proximidades de Cachoeira do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuvas-intensas-que-atuam-nas-proximidades-de-cachoeira-do-sul-6b0d6f8eb9c48)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
