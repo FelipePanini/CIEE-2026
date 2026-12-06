@@ -1,18 +1,14 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 05/12/2026, 14:56:58.
+Gerado por `npm run atualizar-dados` em 06/12/2026, 14:51:41.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.11 m** em 2026-12-05 14:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=02/08/2026&dataFim=05/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.90 m** em 2026-12-05 14:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=02/08/2026&dataFim=05/12/2026))
+- [ ] Telemetria da ANA indisponível nesta execução — o app usa o último JSON salvo.
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 23/11/2026 00:00 — [Defesa Civil mobiliza voluntários e reforça assistência a famílias atingidas em Tupanciretã](https://www.defesacivil.rs.gov.br/defesa-civil-mobiliza-voluntarios-e-reforca-assistencia-a-familias-atingidas-em-tupancireta)
-- 01/12/2026 22:18 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Santo Antônio da Patrulha](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-santo-antonio-da-patrulha)
-- 01/12/2026 20:55 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Osório](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-osorio)
-- 01/12/2026 20:41 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Tapes](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-tapes)
+- (não foi possível ler a página — abrir manualmente)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
