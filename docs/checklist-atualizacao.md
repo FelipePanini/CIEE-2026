@@ -1,20 +1,18 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 07/12/2026, 19:49:57.
+Gerado por `npm run atualizar-dados` em 08/12/2026, 18:20:51.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **12.96 m** em 2026-12-07 19:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=04/08/2026&dataFim=07/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.93 m** em 2026-12-07 18:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=04/08/2026&dataFim=07/12/2026))
+- [ ] Telemetria da ANA indisponível nesta execução — o app usa o último JSON salvo.
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
+- 08/12/2026 17:39 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Quaraí](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-quarai-6b186af1c74e7)
+- 08/12/2026 17:05 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atua nas proximidades de Sant&rsquo;Ana do Livramento](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-sant-ana--6b18631e0f160)
+- 07/12/2026 21:35 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Taquara](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-taquara-6b1750b652575)
 - 07/12/2026 19:33 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Viamão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-viamao-6b1734301bc72)
 - 07/12/2026 19:14 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-guaiba)
-- 07/12/2026 18:33 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Canguçu](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-cangucu)
-- 07/12/2026 18:24 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Viamão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-viamao)
-- 06/12/2026 00:56 — [Defesa Civil alerta: Condição de ATENÇ&Atilde;O para chuva, granizo e vento que devem atuar ao longo da madrugada](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-chuva-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b14dd00b8320)
-- 01/12/2026 22:18 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Santo Antônio da Patrulha](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-santo-antonio-da-patrulha)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
