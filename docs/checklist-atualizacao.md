@@ -1,6 +1,6 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 08/12/2026, 18:20:51.
+Gerado por `npm run atualizar-dados` em 09/12/2026, 21:03:36.
 
 ## Automático (feito pelo script)
 
@@ -8,11 +8,11 @@ Gerado por `npm run atualizar-dados` em 08/12/2026, 18:20:51.
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
+- 09/12/2026 17:16 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Candelária.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-candelaria)
+- 09/12/2026 17:03 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Alegrete.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-alegrete-6b19b4214eee2)
+- 09/12/2026 14:54 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Uruguaiana.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-uruguaian-6b1995c989a7f)
 - 08/12/2026 17:39 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Quaraí](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-quarai-6b186af1c74e7)
 - 08/12/2026 17:05 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atua nas proximidades de Sant&rsquo;Ana do Livramento](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-sant-ana--6b18631e0f160)
-- 07/12/2026 21:35 — [Defesa Civil alerta: condição de ALERTA para chuva, vento e granizo que atuam nas proximidades de Taquara](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-vento-e-granizo-que-atuam-nas-proximidades-de-taquara-6b1750b652575)
-- 07/12/2026 19:33 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Viamão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-viamao-6b1734301bc72)
-- 07/12/2026 19:14 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Guaíba](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-guaiba)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
