@@ -442,27 +442,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Rio Taquari — Estrela/Lajeado (86879300)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=04/08/2026&dataFim=07/12/2026",
-      "data_consulta": "2026-12-07",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=08/08/2026&dataFim=11/12/2026",
+      "data_consulta": "2026-12-11",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-04",
-          13.38
-        ],
-        [
-          "2026-08-05",
-          13.2
-        ],
-        [
-          "2026-08-06",
-          13.02
-        ],
-        [
-          "2026-08-07",
-          13.2
-        ],
         [
           "2026-08-08",
           13.38
@@ -950,6 +934,18 @@
         [
           "2026-12-07",
           13.44
+        ],
+        [
+          "2026-12-08",
+          13.15
+        ],
+        [
+          "2026-12-09",
+          13.09
+        ],
+        [
+          "2026-12-10",
+          13.06
         ]
       ],
       "id": "taquari-lajeado-recente"
@@ -960,27 +956,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Guaíba — Cais Mauá C6 (87450004)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=04/08/2026&dataFim=07/12/2026",
-      "data_consulta": "2026-12-07",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=08/08/2026&dataFim=11/12/2026",
+      "data_consulta": "2026-12-11",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-04",
-          2.05
-        ],
-        [
-          "2026-08-05",
-          1.98
-        ],
-        [
-          "2026-08-06",
-          1.88
-        ],
-        [
-          "2026-08-07",
-          2.06
-        ],
         [
           "2026-08-08",
           1.9
@@ -1463,7 +1443,19 @@
         ],
         [
           "2026-12-07",
-          0.96
+          0.99
+        ],
+        [
+          "2026-12-08",
+          1.05
+        ],
+        [
+          "2026-12-09",
+          0.97
+        ],
+        [
+          "2026-12-10",
+          0.8
         ]
       ],
       "id": "guaiba-cais-maua-recente"
