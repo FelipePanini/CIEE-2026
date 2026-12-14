@@ -1,11 +1,11 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 12/12/2026, 22:09:02.
+Gerado por `npm run atualizar-dados` em 13/12/2026, 21:52:01.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **12.95 m** em 2026-12-12 21:45:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=10/08/2026&dataFim=13/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.86 m** em 2026-12-12 21:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=10/08/2026&dataFim=13/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **12.80 m** em 2026-12-13 21:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=11/08/2026&dataFim=14/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.77 m** em 2026-12-13 20:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=11/08/2026&dataFim=14/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
