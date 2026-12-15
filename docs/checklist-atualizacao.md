@@ -1,18 +1,15 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 13/12/2026, 21:52:01.
+Gerado por `npm run atualizar-dados` em 15/12/2026, 03:35:54.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **12.80 m** em 2026-12-13 21:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=11/08/2026&dataFim=14/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.77 m** em 2026-12-13 20:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=11/08/2026&dataFim=14/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **14.47 m** em 2026-12-15 03:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=12/08/2026&dataFim=15/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.79 m** em 2026-12-15 03:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=12/08/2026&dataFim=15/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 10/12/2026 22:54 — [Defesa Civil alerta: Condição de ATENÇ&Atilde;O para tempestades com granizo e vento que devem atuar ao longo da madrugada](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-tempestades-com-granizo-e-vento-que-devem-atuar-ao-longo-da-madrugada-6b1b57bbe4fea)
-- 09/12/2026 17:16 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Candelária.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-candelaria)
-- 09/12/2026 17:03 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Alegrete.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-alegrete-6b19b4214eee2)
-- 09/12/2026 14:54 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atuam nas proximidades de Uruguaiana.](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atuam-nas-proximidades-de-uruguaian-6b1995c989a7f)
+- (não foi possível ler a página — abrir manualmente)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
