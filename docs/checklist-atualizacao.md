@@ -1,19 +1,15 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 16/12/2026, 16:26:50.
+Gerado por `npm run atualizar-dados` em 17/12/2026, 12:48:16.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.76 m** em 2026-12-16 16:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=13/08/2026&dataFim=16/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.08 m** em 2026-12-16 16:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=13/08/2026&dataFim=16/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.36 m** em 2026-12-17 12:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=14/08/2026&dataFim=17/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.92 m** em 2026-12-17 12:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=14/08/2026&dataFim=17/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 16/12/2026 08:54 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Uruguai. Risco MUITO ALTO em São Borja](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-em-sao-borja-6b227b8d3c630)
-- 04/12/2026 15:31 — [Defesa Civil promove curso comunitário de voluntariado e Nupdecs em Santo &Acirc;ngelo](https://www.defesacivil.rs.gov.br/defesa-civil-promove-curso-comunitario-de-voluntariado-e-nupdecs-em-santo-angelo)
-- 15/12/2026 09:36 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Uruguai. Risco MUITO ALTO em Porto Mauá](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-em-porto-maua)
-- 15/12/2026 09:19 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Uruguai. Risco MUITO ALTO em São Borja](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-em-sao-borja)
-- 15/12/2026 07:57 — [Defesa Civil alerta: ELEVAÇ&Atilde;O no Rio Uruguai. Risco ALTO de inundação em São Borja](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-uruguai-risco-alto-de-inundacao-entre-barra-do-guarita-e-porto-maua-6b211cc1341f7)
+- (não foi possível ler a página — abrir manualmente)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
