@@ -45,12 +45,12 @@
         "nota": "Sem referência oficial de \"nível normal\"; o painel usa a série recente como base."
       },
       "nivel_atual": {
-        "valor": 0.92,
+        "valor": 0.85,
         "unidade": "m",
-        "fonte": "ANA — telemetria Guaíba — Cais Mauá C6 (87450004), leitura de 17/12/2026 12:00",
-        "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=14/08/2026&dataFim=17/12/2026",
-        "data_referencia": "2026-12-17T12:00",
-        "data_consulta": "2026-12-17",
+        "fonte": "ANA — telemetria Guaíba — Cais Mauá C6 (87450004), leitura de 18/12/2026 12:00",
+        "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=15/08/2026&dataFim=18/12/2026",
+        "data_referencia": "2026-12-18T12:00",
+        "data_consulta": "2026-12-18",
         "camada": "ATUAL",
         "nota": "Leitura telemétrica mais recente disponível (dado bruto, sujeito a consistência pela ANA/SGB)."
       }
@@ -93,12 +93,12 @@
         "camada": "HISTORICO"
       },
       "nivel_atual": {
-        "valor": 13.36,
+        "valor": 13.03,
         "unidade": "m",
-        "fonte": "ANA — telemetria Rio Taquari — Estrela/Lajeado (86879300), leitura de 17/12/2026 12:15",
-        "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=14/08/2026&dataFim=17/12/2026",
-        "data_referencia": "2026-12-17T12:15",
-        "data_consulta": "2026-12-17",
+        "fonte": "ANA — telemetria Rio Taquari — Estrela/Lajeado (86879300), leitura de 18/12/2026 12:15",
+        "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=15/08/2026&dataFim=18/12/2026",
+        "data_referencia": "2026-12-18T12:15",
+        "data_consulta": "2026-12-18",
         "camada": "ATUAL",
         "nota": "Leitura telemétrica mais recente disponível (dado bruto, sujeito a consistência pela ANA/SGB)."
       }
