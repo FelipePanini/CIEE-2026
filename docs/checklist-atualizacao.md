@@ -1,15 +1,18 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 18/12/2026, 12:44:49.
+Gerado por `npm run atualizar-dados` em 19/12/2026, 11:58:39.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.03 m** em 2026-12-18 12:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=15/08/2026&dataFim=18/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.85 m** em 2026-12-18 12:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=15/08/2026&dataFim=18/12/2026))
+- [ ] Telemetria da ANA indisponível nesta execução — o app usa o último JSON salvo.
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- (não foi possível ler a página — abrir manualmente)
+- 18/12/2026 22:55 — [Defesa Civil alerta: Condição de ATENÇ&Atilde;O para tempestades com granizo e vento que devem atuar nas próximas horas](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-atencao-para-tempestades-com-granizo-e-vento-que-devem-atuar-nas-proximas-horas)
+- 18/12/2026 20:52 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Uruguai. Risco MUITO ALTO em Uruguaiana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-uruguai-risco-muito-alto-em-uruguaiana)
+- 18/12/2026 17:23 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atuam nas proximidades de Independência](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atuam-nas-proximidades-de-independencia)
+- 18/12/2026 17:16 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atuam nas proximidades de Jaguari](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atuam-nas-proximidades-de-jaguari)
+- 18/12/2026 16:32 — [Defesa Civil alerta: condição SEVERA para tempestade com granizo grande que atua nas proximidades de Jari](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-severa-para-tempestade-com-granizo-grande-que-atua-nas-proximidades-de-jari)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
