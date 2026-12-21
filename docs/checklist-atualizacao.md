@@ -1,15 +1,15 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 20/12/2026, 12:15:02.
+Gerado por `npm run atualizar-dados` em 21/12/2026, 15:55:36.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.13 m** em 2026-12-20 11:45:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=17/08/2026&dataFim=20/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.92 m** em 2026-12-20 11:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=17/08/2026&dataFim=20/12/2026))
+- [ ] Telemetria da ANA indisponível nesta execução — o app usa o último JSON salvo.
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- (não foi possível ler a página — abrir manualmente)
+- 20/12/2026 19:58 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Santa Vitória do Palmar](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b285da790540)
+- 20/12/2026 18:21 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Santa Vitória do Palmar](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vitoria-do-palmar)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
