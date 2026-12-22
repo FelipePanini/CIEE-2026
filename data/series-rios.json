@@ -442,19 +442,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Rio Taquari — Estrela/Lajeado (86879300)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=17/08/2026&dataFim=20/12/2026",
-      "data_consulta": "2026-12-20",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=19/08/2026&dataFim=22/12/2026",
+      "data_consulta": "2026-12-22",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-17",
-          13.71
-        ],
-        [
-          "2026-08-18",
-          13.55
-        ],
         [
           "2026-08-19",
           13.37
@@ -950,6 +942,14 @@
         [
           "2026-12-20",
           13.16
+        ],
+        [
+          "2026-12-21",
+          13.27
+        ],
+        [
+          "2026-12-22",
+          13.31
         ]
       ],
       "id": "taquari-lajeado-recente"
@@ -960,19 +960,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Guaíba — Cais Mauá C6 (87450004)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=17/08/2026&dataFim=20/12/2026",
-      "data_consulta": "2026-12-20",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=19/08/2026&dataFim=22/12/2026",
+      "data_consulta": "2026-12-22",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-17",
-          1.85
-        ],
-        [
-          "2026-08-18",
-          1.83
-        ],
         [
           "2026-08-19",
           1.82
@@ -1464,6 +1456,14 @@
         [
           "2026-12-20",
           1.01
+        ],
+        [
+          "2026-12-21",
+          0.94
+        ],
+        [
+          "2026-12-22",
+          0.88
         ]
       ],
       "id": "guaiba-cais-maua-recente"
