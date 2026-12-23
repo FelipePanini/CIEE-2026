@@ -1,16 +1,15 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 22/12/2026, 13:43:56.
+Gerado por `npm run atualizar-dados` em 23/12/2026, 13:35:40.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.04 m** em 2026-12-22 13:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=19/08/2026&dataFim=22/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.77 m** em 2026-12-22 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=19/08/2026&dataFim=22/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.23 m** em 2026-12-23 13:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=20/08/2026&dataFim=23/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.79 m** em 2026-12-23 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=20/08/2026&dataFim=23/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 20/12/2026 19:58 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Santa Vitória do Palmar](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b285da790540)
-- 20/12/2026 18:21 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Santa Vitória do Palmar](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vitoria-do-palmar)
+- 23/12/2026 07:45 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Uruguaiana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2ba30da4372)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
