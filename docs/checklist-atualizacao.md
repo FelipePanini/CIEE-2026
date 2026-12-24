@@ -1,15 +1,21 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 23/12/2026, 13:35:40.
+Gerado por `npm run atualizar-dados` em 24/12/2026, 13:27:56.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.23 m** em 2026-12-23 13:15:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=20/08/2026&dataFim=23/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.79 m** em 2026-12-23 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=20/08/2026&dataFim=23/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.01 m** em 2026-12-24 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=21/08/2026&dataFim=24/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.91 m** em 2026-12-24 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=21/08/2026&dataFim=24/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 23/12/2026 07:45 — [Defesa Civil alerta: condição de ALERTA para tempestade com granizo e vento que atua nas proximidades de Uruguaiana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2ba30da4372)
+- 24/12/2026 12:20 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Rio Pardo, Camaquã e Mostardas](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d35f863a8d)
+- 24/12/2026 11:33 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a São Lourenço do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d2d0cc647b)
+- 24/12/2026 11:32 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Camaquã e Santa Cruz do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d27e70571e)
+- 15/12/2026 13:50 — [Defesa Civil do RS recebe viaturas através de convênio com o Ministério Público](https://www.defesacivil.rs.gov.br/defesa-civil-do-rs-recebe-viaturas-atraves-de-convenio-com-o-ministerio-publico)
+- 24/12/2026 11:00 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Cachoeira do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d250883344)
+- 24/12/2026 10:51 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a Santa Maria](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d22f2d1916)
+- 24/12/2026 10:41 — [Defesa Civil alerta: condição de ALERTA para tempestades c/ granizo e ventos atuando próximo a São Sepé](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-granizo-e-vento-que-atua-nas-proximidades-de-santa-vito-6b2d20c2a345e)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
