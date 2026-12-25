@@ -442,15 +442,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Rio Taquari — Estrela/Lajeado (86879300)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=21/08/2026&dataFim=24/12/2026",
-      "data_consulta": "2026-12-24",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=22/08/2026&dataFim=25/12/2026",
+      "data_consulta": "2026-12-25",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-21",
-          13.28
-        ],
         [
           "2026-08-22",
           13.16
@@ -950,6 +946,10 @@
         [
           "2026-12-24",
           13.24
+        ],
+        [
+          "2026-12-25",
+          13.02
         ]
       ],
       "id": "taquari-lajeado-recente"
@@ -960,15 +960,11 @@
       "rotulo": "Últimos 125 dias",
       "camada": "ATUAL",
       "fonte": "ANA — telemetria Guaíba — Cais Mauá C6 (87450004)",
-      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=21/08/2026&dataFim=24/12/2026",
-      "data_consulta": "2026-12-24",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=22/08/2026&dataFim=25/12/2026",
+      "data_consulta": "2026-12-25",
       "unidade": "m",
       "agregacao": "máximo diário",
       "pontos": [
-        [
-          "2026-08-21",
-          1.91
-        ],
         [
           "2026-08-22",
           2.09
@@ -1463,7 +1459,11 @@
         ],
         [
           "2026-12-24",
-          0.94
+          1.11
+        ],
+        [
+          "2026-12-25",
+          1
         ]
       ],
       "id": "guaiba-cais-maua-recente"
