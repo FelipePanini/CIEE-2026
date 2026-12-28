@@ -1,19 +1,18 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 27/12/2026, 13:08:50.
+Gerado por `npm run atualizar-dados` em 28/12/2026, 17:00:12.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.27 m** em 2026-12-27 12:45:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=24/08/2026&dataFim=27/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.02 m** em 2026-12-27 12:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=24/08/2026&dataFim=27/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.04 m** em 2026-12-28 16:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=25/08/2026&dataFim=28/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.11 m** em 2026-12-28 16:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=25/08/2026&dataFim=28/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 26/12/2026 19:27 — [Defesa Civil alerta: elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e)
 - 15/12/2026 13:50 — [Defesa Civil do RS recebe viaturas através de convênio com o Ministério Público](https://www.defesacivil.rs.gov.br/defesa-civil-do-rs-recebe-viaturas-atraves-de-convenio-com-o-ministerio-publico)
+- 26/12/2026 19:27 — [Defesa Civil alerta: elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e)
 - 26/12/2026 18:41 — [Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Santa Maria](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e7b9a7524f)
 - 26/12/2026 18:38 — [Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Erechim](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b3001b8319ce)
-- 26/12/2026 18:38 — [Defesa Civil alerta: condição de ALERTA para chuvas com granizo e vento atuando próximo a Bom Jesus](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuando-proximo-a-encruzilhada-do-sul-6b2-6b2ffe055c3b3)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
