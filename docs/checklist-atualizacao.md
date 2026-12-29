@@ -1,14 +1,16 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 28/12/2026, 17:00:12.
+Gerado por `npm run atualizar-dados` em 29/12/2026, 14:14:02.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.04 m** em 2026-12-28 16:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=25/08/2026&dataFim=28/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.11 m** em 2026-12-28 16:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=25/08/2026&dataFim=28/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **13.10 m** em 2026-12-29 14:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=26/08/2026&dataFim=29/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **0.99 m** em 2026-12-29 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=26/08/2026&dataFim=29/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
+- 28/12/2026 18:14 — [Defesa Civil alerta: inundação do rio Santa Maria. Risco MUITO ALTO em Rosário do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-santa-maria-risco-muito-alto-em-rosario-do-sul)
+- 17/12/2026 18:32 — [Defesa Civil do Rio Grande do Sul participa de encontro de integração de forças de segurança no Tribunal de Justiça-RS](https://www.defesacivil.rs.gov.br/defesa-civil-do-rio-grande-do-sul-participa-de-encontro-de-integracao-de-forcas-de-seguranca-no-tribunal-de-justica-rs)
 - 15/12/2026 13:50 — [Defesa Civil do RS recebe viaturas através de convênio com o Ministério Público](https://www.defesacivil.rs.gov.br/defesa-civil-do-rs-recebe-viaturas-atraves-de-convenio-com-o-ministerio-publico)
 - 26/12/2026 19:27 — [Defesa Civil alerta: elevação do rio Jaguarão. Risco ALTO de inundação em Jaguarão](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b2c3f6d4ed39-6b2f2f36586e7-6b303eb8ca10e)
 - 26/12/2026 18:41 — [Defesa Civil alerta: condição de ALERTA para tempestade c/ granizo e vento, atuam nas proximidades de Santa Maria](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-c-granizo-e-vento-atuam-nas-proximidades-de-bage-6b2e78bfa4-6b2e7b9a7524f)
