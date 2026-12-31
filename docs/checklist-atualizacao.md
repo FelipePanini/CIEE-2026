@@ -1,20 +1,21 @@
 # Checklist de atualização dos dados
 
-Gerado por `npm run atualizar-dados` em 30/12/2026, 13:59:11.
+Gerado por `npm run atualizar-dados` em 31/12/2026, 14:10:03.
 
 ## Automático (feito pelo script)
 
-- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **14.88 m** em 2026-12-30 13:30:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=27/08/2026&dataFim=30/12/2026))
-- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.07 m** em 2026-12-30 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=27/08/2026&dataFim=30/12/2026))
+- [x] Nível atual — Rio Taquari — Estrela/Lajeado (86879300): **15.66 m** em 2026-12-31 13:45:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=86879300&dataInicio=28/08/2026&dataFim=31/12/2026))
+- [x] Nível atual — Guaíba — Cais Mauá C6 (87450004): **1.56 m** em 2026-12-31 13:00:00 ([fonte](https://telemetriaws1.ana.gov.br/ServiceANA.asmx/DadosHidrometeorologicos?codEstacao=87450004&dataInicio=28/08/2026&dataFim=31/12/2026))
 
 ## Avisos e alertas recentes da Defesa Civil RS (conferir se há cheia ativa)
 
-- 30/12/2026 13:51 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atua nas proximidades de Giruá](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atua-nas-proximidades-de-girua)
-- 30/12/2026 13:30 — [Defesa Civil alerta: elevação do rio Quaraí. Risco ALTO de inundação em Quaraí](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-quarai-risco-alto-de-inundacao-em-quarai-6b3531b20a67a)
+- 31/12/2026 10:16 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Ibicui. Risco MUITO ALTO em Manoel Viana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-ibicui-risco-muito-alto-em-manoel-viana)
+- 31/12/2026 10:16 — [Defesa Civil alerta: INUNDAÇ&Atilde;O do rio Jacuí. Risco MUITO ALTO em Cachoeira do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-inundacao-do-rio-ibicui-risco-muito-alto-em-manoel-viana-6b365ececa556)
+- 30/12/2026 16:15 — [Defesa Civil alerta: elevação do rio Ibicuí. Risco ALTO de inundação em Manoel Viana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-ibicui-risco-alto-de-inundacao-em-manoel-viana-6b36550f0edf3)
 - 17/12/2026 18:32 — [Defesa Civil do Rio Grande do Sul participa de encontro de integração de forças de segurança no Tribunal de Justiça-RS](https://www.defesacivil.rs.gov.br/defesa-civil-do-rio-grande-do-sul-participa-de-encontro-de-integracao-de-forcas-de-seguranca-no-tribunal-de-justica-rs)
-- 15/12/2026 13:50 — [Defesa Civil do RS recebe viaturas através de convênio com o Ministério Público](https://www.defesacivil.rs.gov.br/defesa-civil-do-rs-recebe-viaturas-atraves-de-convenio-com-o-ministerio-publico)
-- 30/12/2026 13:06 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atua nas proximidades de Caçapava do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atua-nas-proximidades-de-cacapava-do-sul)
-- 30/12/2026 13:00 — [Defesa Civil alerta: condição de ALERTA para tempestade com vento e granizo que atua nas proximidades de São Sepé](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestade-com-vento-e-granizo-que-atua-nas-proximidades-de-sao-sepe)
+- 30/12/2026 16:23 — [Defesa Civil alerta: condição de ALERTA para chuva e vento que atuam nas proximidades de Capão da Canoa, Torres e Caraá](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-chuva-e-vento-que-atuam-nas-proximidades-de-capao-da-canoa-torres-e-caraa)
+- 30/12/2026 16:15 — [Defesa Civil alerta: elevação do rio Ibicuí. Risco ALTO de inundação em Manoel Viana](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-elevacao-do-rio-ibicui-risco-alto-de-inundacao-em-manoel-viana-6b36550f0edf3-6b365e9d9a008)
+- 30/12/2026 16:11 — [Defesa Civil alerta: condição de ALERTA para tempestades com vento e granizo que atuam nas proximidades de Caxias do Sul](https://www.defesacivil.rs.gov.br/defesa-civil-alerta-condicao-de-alerta-para-tempestades-com-vento-e-granizo-que-atuam-nas-proximidades-de-caxias-do-sul)
 
 ## Manual (fontes sem API — conferir e editar o JSON correspondente)
 
